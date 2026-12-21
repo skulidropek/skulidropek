@@ -27,3 +27,7 @@
 </div>
 
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=skulidropek)
+
+<!-- u8views:start -->
+[![skulidropek profile views](https://u8views.com/api/v1/github/profiles/66840575/views/day-week-month-total-count.svg)](https://u8views.com/github/skulidropek)
+<!-- u8views:end -->
